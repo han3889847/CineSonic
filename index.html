@@ -12,11 +12,26 @@
 <div class="wrap hero">
 <div class="intro"><p class="kicker"><span></span> Audio-visual generation</p><h1><span>CineSonic</span><small>A Large-Scale Hierarchically Aligned Dataset and User-Driven Benchmark for Cinematic Audio-Video Generation</small></h1>
 <p class="lead">Who speaks when the camera cuts away? CineSonic connects each utterance to a character across shots, alongside the actions and sounds that make up a scene.</p>
-<div class="actions"><a class="button primary" href="CineSonic.pdf">Read the extended paper <b>PDF</b></a><a class="button" href="CineSonic-code.zip" download>Download code</a></div></div>
+<div class="actions"><a class="button primary" href="#featured-video">Watch the demo</a><a class="button" href="CineSonic.pdf">Read the extended paper <b>PDF</b></a><a class="button" href="CineSonic-code.zip" download>Download code</a></div></div>
 <figure class="viewer"><div class="view-top"><span>Shot sequence</span><span id="counter">01 / 06</span></div><img class="screen" src="shot-1.webp" alt="Two characters face each other on a ship’s deck at sunset." id="frame" width="1120" height="630">
 <div class="strip" role="group" aria-label="Select a shot from the paper"></div>
 <figcaption><strong>Across the cut</strong><span id="shot-label" aria-live="polite">Shot 1 · Wide view of the deck</span></figcaption></figure>
 </div>
+<section class="film-feature" id="featured-video" aria-labelledby="film-title">
+  <div class="wrap film-layout">
+    <div class="film-copy">
+      <p class="kicker"><span></span> CineSonic-Bench</p>
+      <h2 id="film-title">Cat &amp; Dog Radio</h2>
+      <p>A cat and a dog take the microphones for a comedy sketch. The benchmark prompt calls for a back-and-forth in Northeastern Mandarin, with each gesture timed to the dialogue.</p>
+      <p class="film-meta">9 seconds &middot; Mandarin audio</p>
+      <a href="ligen_0512_199.mp4">Open the video (MP4)</a>
+    </div>
+    <video controls playsinline preload="metadata" width="960" height="960" poster="radio-poster.jpg" aria-label="Cat and Dog Radio, a CineSonic-Bench video example">
+      <source src="ligen_0512_199.mp4" type="video/mp4">
+      <a href="ligen_0512_199.mp4">Download the video</a>
+    </video>
+  </div>
+</section>
 <section class="band" id="dataset"><div class="wrap"><p class="kicker"><span></span> Dataset</p><div class="section-lead"><h2>Three tiers of<br>audio-video data</h2><p>Built from roughly 135,000 source videos, the dataset retains the original audio. Successive tiers add stricter quality filtering, richer annotations, and human verification.</p></div>
 <aside aria-label="Dataset release" style="border-left:3px solid var(--accent);padding:2px 18px;margin-bottom:28px"><h3>Dataset release</h3><p>We are packaging approximately 6.72 million clips for public release, about 56% of the 12 million base clips. We plan to finish packaging and publish the entire redistributable subset before March 2027.</p></aside>
 <div class="stats"><div><b>12M</b><h3>Base clips</h3><p>Broad coverage of dialogue, ambient sound, music, and on-screen action.</p></div><div><b>800K</b><h3>High-quality clips</h3><p>Filtered for visual and acoustic quality, with regenerated fine-grained captions.</p></div><div><b>20K</b><h3>Human-verified clips</h3><p>Annotators check timing, character identities, and cross-modal correspondences.</p></div></div>

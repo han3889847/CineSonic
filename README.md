@@ -2,7 +2,7 @@
 
 **A Large-Scale Hierarchically Aligned Dataset and User-Driven Benchmark for Cinematic Audio-Video Generation**
 
-[Project page](https://han3889847.github.io/CineSonic/) · [Extended paper (PDF)](CineSonic.pdf) · [Download the code archive](CineSonic-code.zip)
+[Project page](https://han3889847.github.io/CineSonic/) · [Watch the video demo](https://han3889847.github.io/CineSonic/#featured-video) · [Extended paper (PDF)](CineSonic.pdf) · [Download the code archive](CineSonic-code.zip)
 
 CineSonic links speech, characters, actions, and sound across shots. The dataset contains 12M base clips, an 800K high-quality subset, and a 20K human-verified subset. S²-AVBind connects each utterance to a persistent character identity or an off-screen label. CineSonic-Bench evaluates generation on 330 production requests covering nine task categories and 30 scenarios.
 

@@ -15,3 +15,17 @@
   nav.wrap { height: auto; min-height: 62px; flex-wrap: wrap; gap: 10px; padding-block: 12px; }
   nav .links { flex-wrap: wrap; }
 }
+
+.film-feature { background: #131c2b; color: white; }
+.film-layout { display: grid; grid-template-columns: 1fr minmax(0, 500px); gap: 8%; align-items: center; }
+.film-copy { max-width: 32rem; }
+.film-copy .kicker { color: #ffae82; }
+.film-copy h2 { margin: .9rem 0 1.2rem; }
+.film-copy p { color: #e0e6ee; }
+.film-copy .film-meta { margin: 1.5rem 0 .35rem; font-size: .92rem; }
+.film-copy a { text-decoration: underline; text-underline-offset: .2em; }
+.film-layout video { display: block; width: 100%; height: auto; aspect-ratio: 1; border-radius: 8px; background: #080b10; }
+.button:not(.primary) b { color: var(--muted); }
+@media (max-width: 720px) {
+  .film-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+}
