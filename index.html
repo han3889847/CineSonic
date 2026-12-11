@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="style.css"><script defer src="gallery.js"></script>
 </head>
 <body id="top">
-<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top"><img src="cinesonic.png" width="158" height="27" alt="CineSonic home"></a><div class="links"><a href="#dataset">Dataset</a><a href="#benchmark">Benchmark</a><a href="https://github.com/han3889847/CineSonic">GitHub</a></div></nav></header>
+<header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#top"><img src="cinesonic.png" width="158" height="27" alt="CineSonic home"></a><div class="links"><a href="#dataset">Dataset</a><a href="#benchmark">Benchmark</a><a href="#data-access">Data Access</a><a href="https://github.com/han3889847/CineSonic">GitHub</a></div></nav></header>
 <main>
 <div class="wrap hero">
 <div class="intro"><p class="kicker"><span></span> Audio-visual generation</p><h1><span>CineSonic</span><small>A Large-Scale Hierarchically Aligned Dataset and User-Driven Benchmark for Cinematic Audio-Video Generation</small></h1>
@@ -24,5 +24,37 @@
 <section class="wrap method"><div><p class="kicker"><span></span> Alignment method</p><h2>Following a speaker across shots</h2><p>S²-AVBind tracks faces within each shot, groups the same character across cuts, and checks who is speaking during each utterance. Off-screen speech receives its own label.</p><p>The resulting timeline ties dialogue to persistent character identities, camera movements, actions, and sound events.</p></div><figure class="diagram"><a href="schema.webp" aria-label="Open the full-resolution annotation example"><img src="schema.webp" loading="lazy" alt="Six shots of a conversation on a deck, with an audio waveform, character gallery, and structured captions."></a><figcaption><span>Structured annotation example</span><a href="schema.webp">Full resolution</a></figcaption></figure></section>
 <section class="bench" id="benchmark"><div class="wrap"><p class="kicker"><span></span> CineSonic-Bench</p><div class="section-lead"><h2>330 real-world<br>generation requests</h2><p>Each prompt comes from a production platform and is paired with a reference frame for evaluation. The benchmark spans nine task categories and 30 scenarios, including multi-speaker dialogue and camera changes.</p></div>
 <div class="bench-grid"><figure class="diagram"><a href="examples.webp" aria-label="Open full-resolution qualitative examples"><img src="examples.webp" loading="lazy" alt="Frame and audio timelines for an emotional exchange, a cat and dog conversation, and a boxing match."></a><figcaption><span>CineSonic-Model generation examples</span><a href="examples.webp">Full resolution</a></figcaption></figure><div class="results"><h3>Human evaluation</h3><p>Reviewers scored anonymized outputs on a five-point scale. CineSonic-Model received the highest overall mean score among the four systems evaluated.</p><table><thead><tr><th>Model</th><th>Overall score</th></tr></thead><tbody><tr class="best"><th>CineSonic-Model</th><td>4.06</td></tr><tr><th>NAVA</th><td>3.55</td></tr><tr><th>MOVA</th><td>3.55</td></tr><tr><th>LTX-2.3</th><td>3.53</td></tr></tbody></table></div></div></div></section>
+<section class="wrap access" id="data-access" aria-labelledby="access-title">
+  <h2 id="access-title">Data Access</h2>
+  <p>CineSonic is released in stages. The code and the 330 CineSonic-Bench prompts are available now in <a href="https://github.com/han3889847/CineSonic">this repository</a>. The video clips, annotations, model weights, and benchmark reference images will be released on Hugging Face before March 2027. The Hugging Face pages are being prepared and will be linked here shortly.</p>
+  <div class="access-columns">
+    <div>
+      <h3>Video clips and annotations</h3>
+      <p>Access to the CineSonic video clips and their annotations is granted on request, for non-commercial research only. To apply, request access on the Hugging Face dataset page, provide your name, affiliation, institutional e-mail address, and intended use, and accept the CineSonic Research-Only Data Use Agreement. Every request is reviewed manually.</p>
+      <p>By accepting the agreement, you agree to:</p>
+      <ul>
+      <li>use the data for non-commercial research purposes only;</li>
+      <li>not redistribute, sublicense, sell, or publicly share the video clips;</li>
+      <li>not use the data to identify, profile, or impersonate any person who appears in it;</li>
+      <li>delete the data on request, for example when a rights holder asks for removal;</li>
+      <li>cite the CineSonic paper in any publication that uses the data.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Licenses</h3>
+      <table aria-label="Component licenses">
+        <thead><tr><th scope="col">Component</th><th scope="col">License</th></tr></thead>
+        <tbody>
+        <tr><th scope="row">Code</th><td>Apache-2.0</td></tr>
+        <tr><th scope="row">Annotations and benchmark prompts</th><td>CC BY-NC 4.0</td></tr>
+        <tr><th scope="row">Video clips</th><td>CineSonic Research-Only Data Use Agreement</td></tr>
+        <tr><th scope="row">Model weights</th><td>Apache-2.0</td></tr>
+        </tbody>
+      </table>
+      <h3>Copyright and removal requests</h3>
+      <p>The video clips come from third-party films, series, and other footage. Copyright remains with the original rights holders, and only the legally redistributable portion of the corpus is released. Rights holders who wish to have content removed can contact us at <a href="mailto:715129324@qq.com">715129324@qq.com</a>.</p>
+    </div>
+  </div>
+</section>
 </main><footer class="wrap"><a class="brand" href="#top"><img src="cinesonic.png" alt="CineSonic home" width="126" height="22"></a><div class="links"><a href="CineSonic.pdf">Paper</a><a href="CineSonic-code.zip" download>Code archive</a><a href="https://github.com/han3889847/CineSonic">GitHub</a></div></footer>
 </body></html>
